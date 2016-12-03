@@ -49,3 +49,7 @@ Best way to extend a config in KSP is using `ModuleManager`. Here is how patch f
 	}
 }
 ```
+
+# Introducing a new common filter
+
+The best way is suggesting a new common filter by posting on the [forum](http://forum.kerbalspaceprogram.com/index.php?/topic/149840-discussion-community-category-kit/). A rule of thumb is simple: there must be at least _two_ independent mods that will use the proposed tag. Moreover, the cooperating authors may start using new tag proactively by following "Custom filters" approach described above. Once the tag is turned into common `CCK` will automatically start using common definition instead of the custom one. Then, the author would just drop their patches in the new version with no rush.
