@@ -8,7 +8,7 @@ In order to put a part into a filter there should be a tag assigned to the part.
 
 For now the following common filters are supported by `CCK`:
 * `cck-containers`. Filter for parts that can hold other parts, and it's their primary function. Payload parts may be containers as well but usually they are not.
-* 'cck-lifesupport`. Filter for the parts related to life support oriented gameplay.
+* `cck-lifesupport`. Filter for the parts related to life support oriented gameplay.
 
 All common filters are defined in [common-filters.cfg](https://github.com/BobPalmer/CommunityCategoryKit/blob/master/FOR_RELEASE/GameData/CommunityCategoryKit/common-filters.cfg). See it for more details but don't change either via Github or `ModuleManager`. This file is reserved for `CCK` owners only. Once owners decided to introduce a new common filter they will do it by extending this file.
 
